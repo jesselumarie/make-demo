@@ -2,6 +2,9 @@
 
 Fieldnote is a small, polished Vite demo for planning nearby micro-adventures. It is designed as a realistic playground for [Figma Make in a local codebase](https://help.figma.com/hc/en-us/articles/40775535020695-Make-in-your-local-codebase): enough content and interaction to make visual edits meaningful, without bringing a large framework or design system along for the ride.
 
+<img width="1574" height="1021" alt="image" src="https://github.com/user-attachments/assets/0399eb6a-027b-4c08-bb3a-d84eb930dc47" />
+
+
 ## What is included
 
 - Three selectable adventure moods with distinct routes and map treatments
