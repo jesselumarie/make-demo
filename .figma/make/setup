@@ -1,0 +1,21 @@
+#!/bin/bash
+set -euo pipefail
+
+echo "Checking the Fieldnote toolchain..."
+
+if ! command -v node >/dev/null 2>&1; then
+  echo "Node.js is required. Install Node 20.19+ or 22.12+."
+  exit 1
+fi
+
+if ! command -v npm >/dev/null 2>&1; then
+  echo "npm is required and is normally included with Node.js."
+  exit 1
+fi
+
+if ! node -e 'const [major, minor] = process.versions.node.split(".").map(Number); process.exit((major === 20 && minor >= 19) || (major === 22 && minor >= 12) || major > 22 ? 0 : 1)'; then
+  echo "Node $(node --version) is too old. Install Node 20.19+ or 22.12+."
+  exit 1
+fi
+
+echo "Node $(node --version) and npm $(npm --version) are ready."

@@ -1,0 +1,6 @@
+#!/bin/bash
+set -euo pipefail
+
+echo "Installing project dependencies..."
+npm ci
+echo "Dependencies installed."
