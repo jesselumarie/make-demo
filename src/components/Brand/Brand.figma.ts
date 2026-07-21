@@ -3,7 +3,7 @@ export default {
     label: {
       type: "string",
       label: "Label",
-      defaultValue: "Fieldnote",
+      defaultValue: "Wayfinder",
     },
     showMark: {
       type: "boolean",

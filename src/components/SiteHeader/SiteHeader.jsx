@@ -6,11 +6,11 @@ import NavLink from "../NavLink/NavLink.jsx";
 const defaultLinks = [
   { href: "#routes", label: "Routes" },
   { href: "#ritual", label: "The ritual" },
-  { href: "#field-notes", label: "Field notes" },
+  { href: "#wayfinder", label: "Wayfinder" },
 ];
 
 export default function SiteHeader({
-  brand = "Fieldnote",
+  brand = "Wayfinder",
   ctaLabel = "Find a route",
   links = defaultLinks,
   menuOpen = false,

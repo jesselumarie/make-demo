@@ -70,7 +70,7 @@ test("editable primitives render their semantic and visual variants", async () =
       showMark: false,
     }),
     renderComponent("Eyebrow", {
-      label: "The fieldnote ritual",
+      label: "The wayfinder ritual",
       tone: "light",
       showRule: true,
     }),
@@ -91,7 +91,7 @@ test("editable primitives render their semantic and visual variants", async () =
   assert.match(brand, /Trailbook/);
   assert.doesNotMatch(brand, /brand-mark/);
   assert.match(eyebrow, /eyebrow eyebrow-light/);
-  assert.match(eyebrow, /The fieldnote ritual/);
+  assert.match(eyebrow, /The wayfinder ritual/);
   assert.match(stat, /<dt>12<\/dt><dd>local routes<\/dd>/);
   assert.match(navLink, /Back to the top/);
   assert.match(navLink, /aria-hidden="true">↑/);
@@ -103,7 +103,7 @@ test("page sections compose editable primitives instead of raw action markup", a
     "RouteChooser/RouteChooser.jsx": ["Eyebrow"],
     "RouteDetail/RouteDetail.jsx": ["Button", "Stat"],
     "Ritual/Ritual.jsx": ["Eyebrow"],
-    "FieldNote/FieldNote.jsx": ["Eyebrow"],
+    "Wayfinder/Wayfinder.jsx": ["Eyebrow"],
     "SiteHeader/SiteHeader.jsx": ["Brand", "Button", "IconButton", "NavLink"],
     "SiteFooter/SiteFooter.jsx": ["Brand", "NavLink"],
   };
@@ -199,7 +199,7 @@ test("every exposed component has valid Make-only primitive property metadata", 
     Brand: ["label", "showMark", "variant"],
     Button: ["label", "variant", "icon", "showIcon", "active", "disabled"],
     Eyebrow: ["label", "tone", "showRule"],
-    FieldNote: ["eyebrow", "quote", "meta", "artCaption"],
+    Wayfinder: ["eyebrow", "quote", "meta", "artCaption"],
     Hero: [
       "eyebrow",
       "title",

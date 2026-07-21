@@ -3,7 +3,7 @@ export default {
     brand: {
       type: "string",
       label: "Brand",
-      defaultValue: "Fieldnote",
+      defaultValue: "Wayfinder",
     },
     tagline: {
       type: "string",

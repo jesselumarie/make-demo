@@ -10,7 +10,7 @@ echo "Waiting for ${URL}..."
 
 while [ "$ELAPSED" -lt "$MAX_WAIT" ]; do
   if curl -sf "$URL" >/dev/null 2>&1; then
-    echo "Fieldnote is ready."
+    echo "Wayfinder is ready."
     exit 0
   fi
 
@@ -18,5 +18,5 @@ while [ "$ELAPSED" -lt "$MAX_WAIT" ]; do
   ELAPSED=$((ELAPSED + INTERVAL))
 done
 
-echo "Fieldnote did not start within ${MAX_WAIT} seconds."
+echo "Wayfinder did not start within ${MAX_WAIT} seconds."
 exit 1

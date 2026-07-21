@@ -16,7 +16,7 @@ const defaultSteps = [
 ];
 
 export default function Ritual({
-  eyebrow = "The fieldnote ritual",
+  eyebrow = "The wayfinder ritual",
   heading = "Less planning.",
   emphasis = "More noticing.",
   steps = defaultSteps,

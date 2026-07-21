@@ -2,7 +2,7 @@ import Brand from "../Brand/Brand.jsx";
 import NavLink from "../NavLink/NavLink.jsx";
 
 export default function SiteFooter({
-  brand = "Fieldnote",
+  brand = "Wayfinder",
   tagline = "Small routes for big-feeling days.",
   backLabel = "Back to the top",
 }) {

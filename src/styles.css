@@ -802,40 +802,40 @@ h1 em,
   line-height: 1.55;
 }
 
-.field-note {
+.wayfinder {
   display: grid;
   grid-template-columns: 1fr 1fr;
   min-height: 39rem;
 }
 
-.field-note-card {
+.wayfinder-card {
   display: flex;
   flex-direction: column;
   justify-content: center;
   padding: clamp(4rem, 8vw, 8rem) var(--page-pad);
 }
 
-.field-note-card blockquote {
+.wayfinder-card blockquote {
   max-width: 15ch;
   font-size: clamp(3rem, 5vw, 5.7rem);
   line-height: 0.98;
 }
 
-.field-note-meta {
+.wayfinder-meta {
   margin: 2.5rem 0 0;
   font-size: 0.6rem;
   font-weight: 800;
   letter-spacing: 0.16em;
 }
 
-.field-note-art {
+.wayfinder-art {
   position: relative;
   overflow: hidden;
   min-height: 34rem;
   background: #182f2a;
 }
 
-.field-note-art::before {
+.wayfinder-art::before {
   position: absolute;
   inset: 0;
   content: "";
@@ -1075,11 +1075,11 @@ footer > a:last-child {
     max-width: 11ch;
   }
 
-  .field-note {
+  .wayfinder {
     grid-template-columns: 1fr;
   }
 
-  .field-note-art {
+  .wayfinder-art {
     min-height: 30rem;
   }
 }
@@ -1163,7 +1163,7 @@ footer > a:last-child {
     grid-row: 1 / span 2;
   }
 
-  .field-note-card blockquote {
+  .wayfinder-card blockquote {
     font-size: clamp(2.9rem, 13vw, 4.4rem);
   }
 
