@@ -3,7 +3,7 @@ export default {
     eyebrow: {
       type: "string",
       label: "Eyebrow",
-      defaultValue: "The fieldnote ritual",
+      defaultValue: "The wayfinder ritual",
     },
     heading: {
       type: "string",

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 
-import FieldNote from "./components/FieldNote/FieldNote.jsx";
+import Wayfinder from "./components/Wayfinder/Wayfinder.jsx";
 import Hero from "./components/Hero/Hero.jsx";
 import Ritual from "./components/Ritual/Ritual.jsx";
 import RouteChooser from "./components/RouteChooser/RouteChooser.jsx";
@@ -13,7 +13,7 @@ import { getRoute, routes } from "./routes.js";
 const navigationLinks = [
   { href: "#routes", label: "Routes" },
   { href: "#ritual", label: "The ritual" },
-  { href: "#field-notes", label: "Field notes" },
+  { href: "#wayfinder", label: "Wayfinder" },
 ];
 
 const ritualSteps = [
@@ -32,11 +32,11 @@ const ritualSteps = [
 ];
 
 function getInitialRouteId() {
-  return getRoute(window.localStorage.getItem("fieldnote-active-route")).id;
+  return getRoute(window.localStorage.getItem("wayfinder-active-route")).id;
 }
 
 function getInitialSavedRoutes() {
-  return new Set(JSON.parse(window.localStorage.getItem("fieldnote-saved-routes") ?? "[]"));
+  return new Set(JSON.parse(window.localStorage.getItem("wayfinder-saved-routes") ?? "[]"));
 }
 
 export default function App() {
@@ -51,7 +51,7 @@ export default function App() {
   useLayoutEffect(() => {
     document.documentElement.style.setProperty("--route-accent", activeRoute.accent);
     document.documentElement.style.setProperty("--route-accent-soft", activeRoute.accentSoft);
-    window.localStorage.setItem("fieldnote-active-route", activeRoute.id);
+    window.localStorage.setItem("wayfinder-active-route", activeRoute.id);
   }, [activeRoute]);
 
   useEffect(() => () => window.clearTimeout(toastTimeout.current), []);
@@ -67,16 +67,16 @@ export default function App() {
     const nowSaved = next.has(activeRoute.id);
 
     setSavedRoutes(next);
-    window.localStorage.setItem("fieldnote-saved-routes", JSON.stringify([...next]));
+    window.localStorage.setItem("wayfinder-saved-routes", JSON.stringify([...next]));
     showToast(
-      nowSaved ? "Route tucked away for later." : "Route removed from your fieldnotes.",
+      nowSaved ? "Route tucked away for later." : "Route removed from your saved routes.",
     );
   };
 
   return (
     <>
       <SiteHeader
-        brand="Fieldnote"
+        brand="Wayfinder"
         ctaLabel="Find a route"
         links={navigationLinks}
         menuOpen={menuOpen}
@@ -120,22 +120,22 @@ export default function App() {
         />
 
         <Ritual
-          eyebrow="The fieldnote ritual"
+          eyebrow="The wayfinder ritual"
           heading="Less planning."
           emphasis="More noticing."
           steps={ritualSteps}
         />
 
-        <FieldNote
+        <Wayfinder
           eyebrow="Note from the trail"
           quote="“The afternoon doesn’t need to be productive to be well spent.”"
-          meta="FIELDNOTE NO. 07 · JULY"
+          meta="WAYFINDER NO. 07 · JULY"
           artCaption="STAY OUT A LITTLE LONGER"
         />
       </main>
 
       <SiteFooter
-        brand="Fieldnote"
+        brand="Wayfinder"
         tagline="Small routes for big-feeling days."
         backLabel="Back to the top"
       />

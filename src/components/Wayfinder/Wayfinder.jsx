@@ -1,22 +1,22 @@
 import Eyebrow from "../Eyebrow/Eyebrow.jsx";
 
-export default function FieldNote({
+export default function Wayfinder({
   eyebrow = "Note from the trail",
   quote = "“The afternoon doesn’t need to be productive to be well spent.”",
-  meta = "FIELDNOTE NO. 07 · JULY",
+  meta = "WAYFINDER NO. 07 · JULY",
   artCaption = "STAY OUT A LITTLE LONGER",
 }) {
   const captionWords = artCaption.split(" ");
   const captionBreak = Math.ceil(captionWords.length / 2);
 
   return (
-    <section className="field-note" id="field-notes">
-      <div className="field-note-card">
+    <section className="wayfinder" id="wayfinder">
+      <div className="wayfinder-card">
         <Eyebrow label={eyebrow} />
         <blockquote>{quote}</blockquote>
-        <p className="field-note-meta">{meta}</p>
+        <p className="wayfinder-meta">{meta}</p>
       </div>
-      <div className="field-note-art" aria-hidden="true">
+      <div className="wayfinder-art" aria-hidden="true">
         <div className="moon" />
         <div className="hill hill-back" />
         <div className="hill hill-front" />

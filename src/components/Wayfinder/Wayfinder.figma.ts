@@ -13,7 +13,7 @@ export default {
     meta: {
       type: "string",
       label: "Metadata",
-      defaultValue: "FIELDNOTE NO. 07 · JULY",
+      defaultValue: "WAYFINDER NO. 07 · JULY",
     },
     artCaption: {
       type: "string",

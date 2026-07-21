@@ -1,5 +1,5 @@
 #!/bin/bash
 set -euo pipefail
 
-echo "Starting Fieldnote on port ${PORT:-5173}..."
+echo "Starting Wayfinder on port ${PORT:-5173}..."
 exec npm run dev -- --host 127.0.0.1 --port "${PORT:-5173}" --strictPort

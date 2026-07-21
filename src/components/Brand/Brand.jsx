@@ -1,7 +1,7 @@
 import Icon from "../Icon/Icon.jsx";
 
 export default function Brand({
-  label = "Fieldnote",
+  label = "Wayfinder",
   href = "#top",
   showMark = true,
   variant = "header",
