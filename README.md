@@ -12,6 +12,8 @@ Fieldnote is a small, polished Vite demo for planning nearby micro-adventures. I
 - Saved-route state that persists locally
 - An accessible mobile menu, focus treatments, and reduced-motion support
 - The complete five-file `.figma/make` configuration
+- React component boundaries with curated properties for Figma Make's right panel
+- Reusable Button, IconButton, Brand, Eyebrow, NavLink, Stat, and Icon primitives
 
 ## Run locally
 
@@ -28,7 +30,7 @@ Open [http://localhost:5173](http://localhost:5173).
 npm run check
 ```
 
-The app has no runtime dependencies. Vite is the only development dependency, while behavior tests use Node's built-in test runner.
+The dependency surface is intentionally small: React and React DOM at runtime, plus Vite and its React plugin for development. Behavior and component-contract tests use Node's built-in test runner.
 
 ## Open in Figma Make
 
@@ -44,3 +46,11 @@ The four lifecycle scripts are safe to run repeatedly:
 ```
 
 Node 20.19+ or 22.12+ is required by Vite 8.
+
+## Editable component properties
+
+The component folders under `src/components` pair each React component with a URL-less `.figma.ts` sidecar. The `codeProperties` in those files define the text, number, boolean, and select controls that Figma Make can show when the corresponding component is selected. Repeated controls are actual component instances rather than similarly styled raw elements, so buttons, icons, labels, brand marks, navigation links, and stats each have their own focused editing surface.
+
+Make Local resolves these definitions by matching each selected React component to its same-named, colocated `.figma.ts` sidecar. `figma.config.json` mirrors the source and template globs for Code Connect tooling. The controls intentionally expose stable presentation props while leaving callbacks, arrays, route data, and CSS plumbing inside the code.
+
+These URL-less files are Make property definitions, not publishable Dev Mode Code Connect mappings. Full Code Connect would additionally require a real, published Figma library component URL for each mapping and the Code Connect CLI package; no placeholder URLs are included here.
